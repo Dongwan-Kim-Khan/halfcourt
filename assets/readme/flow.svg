@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="290" viewBox="0 0 1200 290" role="img" aria-labelledby="t d">
+<title id="t">픽업 게임 기록 순서</title>
+<desc id="d">네 단계: 1 코트 찾기, 2 픽업 뛰기, 3 기록하기, 4 이의가 없으면 다음 날 새벽 5시에 확정.</desc>
+<rect width="1200" height="290" rx="26" fill="#F3EFE8"/>
+<g font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif"><rect x="48" y="262" width="1104" height="4" fill="#0A0A0A" opacity="0.12"/><g transform="translate(48 50)"><rect width="252" height="190" rx="16" fill="#FFFFFF"/>
+<rect x="24" y="24" width="52" height="52" fill="#0A0A0A"/><text x="50" y="62" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="28" font-weight="700" fill="#FFFFFF">1</text>
+<text x="24" y="116" font-size="30" font-weight="800" fill="#0A0A0A">코트 찾기</text><text x="24" y="152" font-size="22" fill="#3A3630">지도에서</text><text x="24" y="183" font-size="22" fill="#3A3630">가까운 코트</text></g><g transform="translate(336 50)"><rect width="252" height="190" rx="16" fill="#FFFFFF"/>
+<rect x="24" y="24" width="52" height="52" fill="#0A0A0A"/><text x="50" y="62" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="28" font-weight="700" fill="#FFFFFF">2</text>
+<text x="24" y="116" font-size="30" font-weight="800" fill="#0A0A0A">픽업 뛰기</text><text x="24" y="152" font-size="22" fill="#3A3630">같은 코트 사람이</text><text x="24" y="183" font-size="22" fill="#3A3630">한 방에 모여요</text></g><g transform="translate(624 50)"><rect width="252" height="190" rx="16" fill="#FFFFFF"/>
+<rect x="24" y="24" width="52" height="52" fill="#0A0A0A"/><text x="50" y="62" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="28" font-weight="700" fill="#FFFFFF">3</text>
+<text x="24" y="116" font-size="30" font-weight="800" fill="#0A0A0A">기록하기</text><text x="24" y="152" font-size="22" fill="#3A3630">팀을 나누고</text><text x="24" y="183" font-size="22" fill="#3A3630">이긴 쪽을 보내요</text></g><g transform="translate(912 50)"><rect width="252" height="190" rx="16" fill="#FFFFFF"/>
+<rect x="24" y="24" width="52" height="52" fill="#FF6D2D"/><text x="50" y="62" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="28" font-weight="700" fill="#FFFFFF">4</text>
+<text x="24" y="116" font-size="30" font-weight="800" fill="#0A0A0A">확정</text><text x="24" y="152" font-size="22" fill="#3A3630">이의가 없으면</text><text x="24" y="183" font-size="22" fill="#3A3630">다음 날 새벽 5시</text></g></g></svg>

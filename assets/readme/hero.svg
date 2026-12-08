@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440" role="img" aria-labelledby="t d">
+<title id="t">하프코트</title>
+<desc id="d">하프코트: 코트마다 챔피언 자리가 있어요. 동네 농구장에서 뛴 픽업 게임을 기록하면 이긴 판이 쌓여 그 코트의 순위가 되는 앱. 오른쪽에는 앱 아이콘의 코트 라인 마크.</desc>
+<defs><clipPath id="c"><rect width="1200" height="440" rx="26"/></clipPath></defs>
+<g clip-path="url(#c)">
+<rect width="1200" height="440" fill="#0A0A0A"/>
+<g transform="translate(760 0) scale(0.4297)"><path fill="#FF6D2D" d="M-51.2 -51.2H532.5V389.1H-51.2Z"/><path fill="#FFFFFF" d="M-51.2 371.7H549.9V406.5H-51.2Z"/><path fill="#FFFFFF" d="M515.1 -51.2H549.9V406.5H515.1Z"/><path fill="#FFFFFF" d="M826.4 -51.2V0A293.9 293.9 0 0 1 532.5 293.9V259.1A259.1 259.1 0 0 0 791.6 0V-51.2Z"/><path fill="#FFFFFF" d="M939.0 -51.2V0A836.6 836.6 0 0 1 102.4 836.6V801.8A801.8 801.8 0 0 0 904.2 0V-51.2Z"/><path fill="#FFFFFF" d="M-51.2 801.8H102.4V836.6H-51.2Z"/></g>
+</g>
+<g font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" fill="#FFFFFF">
+<text x="64" y="76" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="20" fill="#FF6D2D" letter-spacing="0.5">HALFCOURT · 서울 야외 농구장 · 픽업 게임 기록 앱</text>
+<text x="60" y="198" font-size="124" font-weight="800" letter-spacing="-3">하프코트</text>
+<text x="64" y="262" font-size="40" font-weight="700">코트마다 챔피언 자리가 있어요</text>
+<text x="64" y="320" font-size="26" fill="#D6D6D6">동네 농구장에서 뛴 픽업 게임을 기록하면,</text>
+<text x="64" y="356" font-size="26" fill="#D6D6D6">이긴 판이 쌓여 그 코트의 순위가 돼요.</text>
+<text x="64" y="408" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="20" fill="#9A9A9A">Expo · React Native · Skia 벡터 지도 · Supabase</text>
+</g></svg>
